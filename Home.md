@@ -17,7 +17,7 @@ Welcome to the avocadopi wiki!
     * Power Circuits (Switch mode from AUK REV 1)
     * 
 * Design PCB
-    * 
+    * Test Points for voltage etc
 * Boot Linux
 * Get Camera to work
 * Connectors
