@@ -22,3 +22,13 @@ Buy:
 - Raspberry Pi Camera plug
 - FFC for cam
 - Camera module
+
+----
+
+Goal for next week:
+
+- Start PCB / Schematic
+- Import Chip to library
+- Get price for camera
+- Import Switch Mode
+- Get startet drawing schematic
