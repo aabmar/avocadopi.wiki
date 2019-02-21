@@ -8,6 +8,14 @@ Welcome to the avocadopi wiki!
     * 
 * Boot Linux
 * Get Camera to work
+* Connectors
+    * PoE
+    * I2C
+    * SPI
+    * USB
+    *
+* Sensors
+    *
 
 Buy:
 - Raspberry Pi Camera plug
