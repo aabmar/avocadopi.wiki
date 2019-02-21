@@ -1,7 +1,7 @@
 Welcome to the avocadopi wiki!
 
 * Select Components
- * Camera
+    * Camera
  * Power Circuits
  * 
 * Design PCB
