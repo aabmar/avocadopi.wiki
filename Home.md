@@ -1,3 +1,15 @@
+----
+
+Goal for next week:
+
+- Start PCB / Schematic
+- Import Chip to library
+- Get price for camera
+- Import Switch Mode
+- Get startet drawing schematic
+- Read up on booting chip
+----
+
 Welcome to the avocadopi wiki!
 
 * Select Components
@@ -25,12 +37,3 @@ Buy:
 - FFC for cam
 - Camera module
 
-----
-
-Goal for next week:
-
-- Start PCB / Schematic
-- Import Chip to library
-- Get price for camera
-- Import Switch Mode
-- Get startet drawing schematic
