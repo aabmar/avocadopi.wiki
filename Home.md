@@ -15,7 +15,8 @@ Welcome to the avocadopi wiki!
     * USB
     *
 * Sensors
-    *
+    * SI7021 - Humidity and temp sensor
+    * CCS811 - CO2 and VOC sensor
 
 Buy:
 - Raspberry Pi Camera plug
