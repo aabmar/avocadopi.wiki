@@ -13,7 +13,8 @@ Welcome to the avocadopi wiki!
     * I2C
     * SPI
     * USB
-    *
+    * VGA
+    * Micro SD Card
 * Sensors
     * SI7021 - Humidity and temp sensor
     * CCS811 - CO2 and VOC sensor
