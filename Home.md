@@ -8,6 +8,10 @@ Goal for next week:
 - Sjekke ut OTG
 - Polaritet på LEDS
 - Sjekke driver for OV5647, hvilken Kernel støttes
+- 3d print modul:
+    - Web side ?? med START, UPLOAD gcode, STOP, PAUSE
+    - Cura support (forstå octoprint protocol)
+    - 
 
 ----
 
