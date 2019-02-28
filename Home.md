@@ -7,6 +7,8 @@ Goal for next week:
 - Read up on booting chip
 - Boot up Leechi Pi
 - Add JTAG
+- Sjekke ut OTG
+- Polaritet på LEDS
 
 ----
 
