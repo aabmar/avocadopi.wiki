@@ -6,7 +6,6 @@ Goal for next week:
 - Import Chip to library
 - Get price for camera
 - Import Switch Mode
-- Get startet drawing schematic
 - Read up on booting chip
 ----
 
