@@ -2,6 +2,7 @@
 
 Goal for next week:
 
+- Order Serial2Usb
 - Order Camera
 - Import Switch Mode
 - Read up on booting chip
