@@ -29,6 +29,8 @@ Welcome to the avocadopi wiki!
     * VGA
     * Micro SD Card
     * JTAG for Flash
+    * Wifi??
+
 * Sensors
     * SI7021 - Humidity and temp sensor
     * CCS811 - CO2 and VOC sensor
