@@ -2,11 +2,12 @@
 
 Goal for next week:
 
-- Start PCB / Schematic
-- Import Chip to library
-- Get price for camera
+- Order Camera
 - Import Switch Mode
 - Read up on booting chip
+- Boot up Leechi Pi
+- Add JTAG
+
 ----
 
 Welcome to the avocadopi wiki!
