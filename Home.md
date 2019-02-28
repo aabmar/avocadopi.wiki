@@ -4,12 +4,10 @@ Goal for next week:
 
 - Order Serial2Usb
 - Order Camera
-- Import Switch Mode
-- Read up on booting chip
-- Boot up Leechi Pi
 - Add JTAG
 - Sjekke ut OTG
 - Polaritet på LEDS
+- Sjekke driver for OV5647, hvilken Kernel støttes
 
 ----
 
