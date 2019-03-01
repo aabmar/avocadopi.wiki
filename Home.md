@@ -4,7 +4,9 @@ Goal for next week:
 
 - Order Serial2Usb
 - Order Camera
-- Add JTAG
+- Add 3V LDO
+- Finish layout for pcb
+- Routing
 - Sjekke driver for OV5647, hvilken Kernel støttes
 - 3d print modul:
     - Web side ?? med START, UPLOAD gcode, STOP, PAUSE
