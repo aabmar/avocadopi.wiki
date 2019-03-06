@@ -5,6 +5,8 @@ Goal for next week:
 - Order Serial2Usb
 - Order Camera
 - Add 3V LDO
+- Add powerplanes
+- Add decoupling caps
 - Check SD card VDD and VCC
 - Finish layout for pcb
 - Routing
