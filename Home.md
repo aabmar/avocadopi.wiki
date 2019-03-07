@@ -11,6 +11,7 @@ Goal for next week:
 - Finish layout for pcb
 - Routing
 - Sjekke driver for OV5647, hvilken Kernel støttes
+- Sjekke driver for OV5640
 - 3d print modul:
     - Web side ?? med START, UPLOAD gcode, STOP, PAUSE
     - Cura support (forstå octoprint protocol)
