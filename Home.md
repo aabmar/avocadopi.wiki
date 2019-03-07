@@ -12,6 +12,7 @@ Goal for next week:
 - Routing
 - Sjekke driver for OV5647, hvilken Kernel støttes
 - Sjekke driver for OV5640(?)/**OV5642**
+    - Det finnes allerede driver for OV5642 på LicheePi
 - 3d print modul:
     - Web side ?? med START, UPLOAD gcode, STOP, PAUSE
     - Cura support (forstå octoprint protocol)
