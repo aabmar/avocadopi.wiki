@@ -4,12 +4,8 @@ Goal for next week:
 
 - Order Serial2Usb
 - Order Camera
-- Add 3V LDO
-- Add powerplanes
-- Add decoupling caps
 - Check SD card VDD and VCC
 - Finish layout for pcb
-- Routing
 - Sjekke driver for OV5647, hvilken Kernel støttes
 - Sjekke driver for OV5640(?)/**OV5642**
     - Det finnes allerede driver for OV5642 på LicheePi
