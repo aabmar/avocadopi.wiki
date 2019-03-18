@@ -6,6 +6,7 @@ Goal for next week:
 - Order Camera
 - Check SD card VDD and VCC
 - Finish layout for pcb
+- Keep out zone arround camera connector pads
 - Sjekke driver for OV5647, hvilken Kernel støttes
 - Sjekke driver for OV5640(?)/**OV5642**
     - Det finnes allerede driver for OV5642 på LicheePi
