@@ -4,9 +4,7 @@ Goal for next week:
 
 - Order Serial2Usb
 - Order Camera
-- Check SD card VDD and VCC
 - Finish layout for pcb
-- Jumper for selecting voltage supply
 - Keep out zone arround camera connector pads
 - Sjekke driver for OV5647, hvilken Kernel støttes
 - Sjekke driver for OV5640(?)/**OV5642**
