@@ -7,7 +7,7 @@ Goal for next week:
 - Finish layout for pcb
 - Keep out zone arround camera connector pads
 - Sjekke driver for OV5647, hvilken Kernel støttes
-- Sjekke driver for OV5640(?)/**OV5642**
+- Sjekke driver for **OV5640**/OV5642
     - Det finnes allerede driver for OV5642 på LicheePi
 - 3d print modul:
     - Web side ?? med START, UPLOAD gcode, STOP, PAUSE
