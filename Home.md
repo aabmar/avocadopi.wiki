@@ -4,8 +4,6 @@ Goal for next week:
 
 - Order Serial2Usb
 - Order Camera
-- Finish layout for pcb
-- Neopixe pin out
 - logo
 - Sjekke driver for OV5647, hvilken Kernel støttes
 - Sjekke driver for **OV5640**/OV5642
